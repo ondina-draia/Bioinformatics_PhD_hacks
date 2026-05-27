@@ -75,4 +75,4 @@
 
 ---
 
-*Notes written by: Remi | PhD Bioinformatics*
+*Notes written by: | PhD Bioinformatics*
